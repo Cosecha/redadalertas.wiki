@@ -11,3 +11,4 @@
 1. **Organizers**
   * [User Testing](./UserTesting)
 1. [FAQ](./FAQ)
+1. [In The News](./InTheNews)

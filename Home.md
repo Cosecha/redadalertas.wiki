@@ -13,3 +13,5 @@ This wiki is the main source of documentation to explain the project's goals and
 
 
 ## [Frequently Asked Questions](./FAQ)
+
+## [In The News](./InTheNews)
