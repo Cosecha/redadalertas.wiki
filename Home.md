@@ -9,7 +9,7 @@ This wiki is the main source of documentation to explain the project's goals and
 |  [Why](./Why)   |  [Front-End](./FrontEnd) | Branding   | [User Testing](./UserTesting)|
 |   [How](./How)  |   [Back-End](./BackEnd) |Social Media| Verifiers   |
 |  [When](./When) |            | Print      | Training    |
-|               |           |  Translators   |              | |
+|               |           |  [Translators](./Translators)   |              | |
 
 
 ## [Frequently Asked Questions](./FAQ)
