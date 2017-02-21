@@ -10,5 +10,4 @@
   * [Translators](./Translators)
 1. **Organizers**
   * [User Testing](./UserTesting)
-
 1. [FAQ](./FAQ)

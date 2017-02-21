@@ -12,7 +12,7 @@ For right now, the MVP for RedadAlertas comes in the form of a mobile responsive
 
 The code for this project is [in this very GitHub repo](http://github.com/cosecha/RedadAlertas).
 
-You will see in the **README** details on how to set set this up locally for development.
+You will see in the **[README](https://github.com/Cosecha/redadalertas/blob/master/README.md)** details on how to set set this up locally for development.
 
 ## How to Contribute
 
