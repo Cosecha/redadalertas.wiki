@@ -16,12 +16,6 @@ With open-source software, instead of having to trust a few unknown developers, 
 
 This is the power of open-source software.
 
-### What if people report fake raids to scare people?
-
-The way the system is designed, this will minimized.
-
-Check back soon for details.
-
 ### I'm not a coder, how can I help?
 
 Thanks for wanting to help! Check out the page for non-coders, and decide how you want to contribute?
