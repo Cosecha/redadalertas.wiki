@@ -1,6 +1,6 @@
 ## How?
 
-The minimum viable product for this project comes in the form of a mobile accessible web application. This web application will mainly serve to kinds of people:
+The minimum viable product for this project comes in the form of a mobile accessible web application. This web application will mainly serve two kinds of people:
 - Subscribers
 - Verifiers
 
