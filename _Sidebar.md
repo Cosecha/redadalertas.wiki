@@ -7,6 +7,7 @@
   * [Front End](https://github.com/Cosecha/redadalertas/blob/master/CONTRIBUTING.md)
   * [Back End](https://github.com/Cosecha/redadalertas-api/blob/master/CONTRIBUTING.md)
 1. **Creatives**
+  * [Designers](./Designers)
   * [Translators](./Translators)
 1. **Organizers**
   * [User Testing](./UserTesting)
