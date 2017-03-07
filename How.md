@@ -20,19 +20,19 @@ User Flow:
 - User can enter more details to improve geo targeting
 - User can opt to become a Verifier as well
 
-**Verifiers**
+**Reporters**
 
 These are people that will use the web app more frequently in order to:
 - Verify alerts
 - Upload media
 
-NOTE: It is possible that people can verify through SMS, but that hasn't been mapped out yet. You're welcome to make a flowchart of a possible way to do it.
+NOTE: It is possible that people can report through SMS, but that hasn't been mapped out yet. You're welcome to make a flowchart of a possible way to do it.
 
-For this group of people, we *will* need to collect more data to verify identity, and avoid approving a malicious user as a verifier.
+For this group of people, we *will* need to collect more data to verify identity, and avoid approving a malicious user as a reporter.
 
-**Admins**
+**Verifier**
 
-The web application should also have a UI for Admins. These will be very few people. The main function of these will be to:
+The web application should also have a UI for Verifiers. These will be very few people. The main function of these will be to:
 - Export data on raids to share with the public
-- Approve Verifiers
+- Approve Reporters
 - Revoke user accounts with malicious behavior
