@@ -28,7 +28,7 @@ If you would like to volunteer as a translator, please let us know by [creating 
 
 ### I'm not a coder, how can I help?
 
-Thanks for wanting to help! Please check out the pages for non-coders in the sidebar, and decide how you want to contribute.
+Thanks for wanting to help! Please check out the pages for non-coders in the sidebar, and [reach out to us on Gitter](https://gitter.im/redadalertas/Lobby) with how you want to contribute.
 
 ### Will you charge for this?
 
