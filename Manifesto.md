@@ -18,6 +18,8 @@ Things you can do:
 1. **Protect your contact information** (or identity) to prevent harrassment.
 1. **Get enough sleep.** This project is important, but you are no good to us if you are burning out.
 
+### *[Contributor Coventant](https://github.com/Cosecha/redadalertas/blob/master/CODE_OF_CONDUCT.md)*
+
 
 ### *This project subscribes to the **[Cosecha Principles](http://wiki.movimientocosecha.com/doku.php/cosecha:principles)**:*
 
