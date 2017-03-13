@@ -1,4 +1,5 @@
-1. [Home](./Home)
+1. **[Home](./Home)**
+  * [A Manifesto](./Manifesto)
 1. **Project Vision**
   * [Why](./Why)
   * [How](./How)
