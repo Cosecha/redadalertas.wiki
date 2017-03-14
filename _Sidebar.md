@@ -1,7 +1,7 @@
 1. **[Home](./Home)**
   * [A Manifesto](./Manifesto)
 1. **[Project Vision](./Vision)**
-  * [Why](./Vision)
+  * [Why](./Vision#why-is-this-needed)
   * [How](./Vision)
   * [When](./Vision)
 1. **Developers**
