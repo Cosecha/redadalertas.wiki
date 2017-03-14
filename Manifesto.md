@@ -12,6 +12,8 @@ There will always be new input. Situations will always be changing. New feedback
 
 We should not let that detract us moving the project forward. Let's not fall into the trap of paralysis by analysis.
 
+NOTE: Discuss how security will be addressed and how that fits into this.
+
 ### *Practice Self-Care*
 
 Things you can do:
