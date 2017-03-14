@@ -2,8 +2,8 @@
   * [A Manifesto](./Manifesto)
 1. **[Project Vision](./Vision)**
   * [Why](./Vision#why-is-this-needed)
-  * [How](./Vision)
-  * [When](./Vision)
+  * [How](./Vision#when)
+  * [When](./Vision#how)
 1. **Developers**
   * [Front End](https://github.com/Cosecha/redadalertas/blob/master/CONTRIBUTING.md)
   * [Back End](https://github.com/Cosecha/redadalertas-api/blob/master/CONTRIBUTING.md)
