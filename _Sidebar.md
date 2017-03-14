@@ -1,9 +1,9 @@
 1. **[Home](./Home)**
   * [A Manifesto](./Manifesto)
-1. **Project Vision**
-  * [Why](./Why)
-  * [How](./How)
-  * [When](./When)
+1. **[Project Vision](./Vision)**
+  * [Why](./Vision)
+  * [How](./Vision)
+  * [When](./Vision)
 1. **Developers**
   * [Front End](https://github.com/Cosecha/redadalertas/blob/master/CONTRIBUTING.md)
   * [Back End](https://github.com/Cosecha/redadalertas-api/blob/master/CONTRIBUTING.md)
