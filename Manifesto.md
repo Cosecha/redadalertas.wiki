@@ -12,15 +12,11 @@ There will always be new input. Situations will always be changing. New feedback
 
 We should not let that detract us moving the project forward. Let's not fall into the trap of paralysis by analysis.
 
-NOTE: Discuss how security will be addressed and how that fits into this.
-
 ### *Practice Self-Care*
 
 Things you can do:
 1. **Protect your contact information** (or identity) to prevent harrassment.
 1. **Get enough sleep.** This project is important, but you are no good to us if you are burning out.
-
-### *[Contributor Coventant](https://github.com/Cosecha/redadalertas/blob/master/CODE_OF_CONDUCT.md)*
 
 
 ### *This project subscribes to the **[Cosecha Principles](http://wiki.movimientocosecha.com/doku.php/cosecha:principles)**:*
